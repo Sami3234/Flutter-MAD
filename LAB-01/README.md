@@ -1,6 +1,9 @@
-# lab_01
+# LAB-01: Flutter Counter Project
 
-A new Flutter project.
+Yeh Flutter ka default Counter Application project hai jo state management aur basic widget structure ko demonstrate karta hai.
+
+## Overview
+Is application mein aik counter feature shamil hai jisme floating action button tap karne par counter increment hota hai.
 
 ## Getting Started
 
