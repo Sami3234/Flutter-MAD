@@ -16,7 +16,7 @@ A smart canteen management application built with Flutter and Dart for Mobile Ap
 
 | 1. Login Screen | 2. Canteen Menu |
 | :---: | :---: |
-| ![Login Screen](screenshots/login_screen.png) | ![Menu Screen](screenshots/menu_screen.png) |
+| ![Login Screen](screenshots/login.jpeg) | ![Menu Screen](screenshots/menu_screen.png) |
 | *Student Authentication* | *Menu Catalog with Category Filter Chips* |
 
 | 3. Wallet Recharge Dialog | 4. Payment & Order Receipt |
