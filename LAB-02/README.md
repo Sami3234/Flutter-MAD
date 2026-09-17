@@ -12,33 +12,23 @@ A smart canteen management application built with Flutter and Dart for Mobile Ap
 
 ## 📸 Application Screenshots
 
-> Save your screen images inside the [`screenshots/`](screenshots/) folder with the names below:
+| 1. Login Screen | 2. Canteen Menu | 3. Student Profile |
+| :---: | :---: | :---: |
+| <img src="screenshots/login.jpeg" alt="Login Screen" width="240" /> | <img src="screenshots/Menu.jpeg" alt="Menu Screen" width="240" /> | <img src="screenshots/profile.jpeg" alt="Profile Screen" width="240" /> |
+| *Student Authentication* | *Category Chips & Menu Items* | *Student Info & 15% Discount Toggle* |
 
-| 1. Login Screen | 2. Canteen Menu |
-| :---: | :---: |
-| ![Login Screen](screenshots/login.jpeg) | ![Menu Screen](screenshots/menu_screen.png) |
-| *Student Authentication* | *Menu Catalog with Category Filter Chips* |
+<br/>
 
-| 3. Wallet Recharge Dialog | 4. Payment & Order Receipt |
-| :---: | :---: |
-| ![Recharge Dialog](screenshots/recharge_dialog.png) | ![Payment Success](screenshots/payment_success.png) |
-| *Card Balance Top-Up via Navbar* | *Bill Calculation & Receipt Summary* |
-
-| 5. Student Profile | 6. Order History |
-| :---: | :---: |
-| ![Profile Screen](screenshots/profile_screen.png) | ![Order History](screenshots/orders_screen.png) |
-| *Student Info & Discount Tier Switch* | *Log of Placed Orders* |
-
-| 7. Dart Console Output |
-| :---: |
-| ![Console Output](screenshots/console_output.png) |
-| *Standalone Terminal Runner* |
+### 💻 Build & Execution Output
+<p align="center">
+  <img src="screenshots/MDA.png" alt="Build & Terminal Output" width="600" />
+</p>
 
 ---
 
 ## 📋 Features & Tasks
 
-- **Task 1: Student Profile Setup**: Stores student name, ID, email, age, and campus card balance using Dart data types (`String`, `int`, `double`, `bool`).
+- **Task 1: Student Profile Setup**: Stores student name (`M.Sami Ullah`), ID (`FA24-BSE-080`), email, age, and campus card balance using Dart primitive data types (`String`, `int`, `double`, `bool`).
 - **Task 2: Access & Discount System**: Uses `if-else` branching for authentication and applies a 15% discount for hostelite students and 5% for day scholars.
 - **Task 3: Canteen Management**: Uses Dart collections — `List` for menu items, `Map` for item pricing and cart quantities, and `Set` for unique categories.
 - **Task 4: Order & Bill Calculation**: Computes item subtotal, applies dynamic discount rates, calculates the final payable bill, and handles campus card deductions.
