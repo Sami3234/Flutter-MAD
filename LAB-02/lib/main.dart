@@ -232,8 +232,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   // ---------------------------------------------------------------------------
   // TASK 1: Student Profile Setup (Variables & Data Types)
   // ---------------------------------------------------------------------------
-  String studentName = "Ali Khan";          // String
-  String studentId = "FA21-BCS-045";        // String
+  String studentName = "M.Sami Ullah";      // String
+  String studentId = "FA24-BSE-080";        // String
   String studentEmail = "student@gmail.com"; // String
   int studentAge = 21;                      // int
   double cardBalance = 750.0;               // double

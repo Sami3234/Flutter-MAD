@@ -45,8 +45,8 @@ void main() {
   // TASK 1: Student Profile Setup (Variables & Data Types)
   // -----------------------------------------------------
   print('--- TASK 1: Student Profile Setup ---');
-  String studentName = "Ali Khan";          // String: text data
-  String studentId = "FA21-BCS-045";        // String: alphanumeric ID
+  String studentName = "M.Sami Ullah";      // String: text data
+  String studentId = "FA24-BSE-080";        // String: alphanumeric ID
   int studentAge = 21;                      // int: whole number
   double campusCardBalance = 650.0;         // double: decimal / price
   bool isRegisteredStudent = true;          // bool: true / false
