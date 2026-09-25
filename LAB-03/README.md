@@ -19,7 +19,8 @@ A digital tasbeeh counter application built with Flutter and Dart for Mobile App
 
 | 1. Dhikr Selection Screen | 2. Tasbeeh Counter Screen |
 | :---: | :---: |
-| <img src="screenshots/screen1.png" alt="Dhikr Selection Screen" width="260" /> | <img src="screenshots/screen2.png" alt="Tasbeeh Counter Screen" width="260" /> |
+| <img width="300" height="400" alt="Screenshot 2026-09-25 111551" src="https://github.com/user-attachments/assets/2b2831ab-8433-4130-8c08-aef60c942cb4" />| <img width="300" height="400" alt="Screenshot 2026-09-25 111609" src="https://github.com/user-attachments/assets/08688e0e-ae8a-444f-9ec0-aba50ad5779c" />
+ |
 | *Dhikr Cards & Target Selection* | *Interactive Circular Counter & Haptic Feedback* |
 
 <br/>
