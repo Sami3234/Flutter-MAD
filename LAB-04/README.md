@@ -12,7 +12,7 @@ A Flutter mobile and web application designed to display a Student's Digital Ide
 | 1. Campus Dashboard | 2. Student ID Card |
 | :---: | :---: |
 | <img width="300" height="513" alt="Screenshot 2026-10-01 225443" src="https://github.com/user-attachments/assets/df05062c-c650-4d40-a317-50a8035f408f" />
- <br/>| <img width="415" height="574" alt="Screenshot 2026-10-01 220424" src="https://github.com/user-attachments/assets/b246afd7-445a-480c-b148-ec1ee483eef3" />
+ <br/>| <img width="300" height="513" alt="Screenshot 2026-10-01 220424" src="https://github.com/user-attachments/assets/b246afd7-445a-480c-b148-ec1ee483eef3" />
  <br/>|
 
 | 3. Navigation Drawer | 4. Enrolled Courses Page |
