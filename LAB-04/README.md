@@ -12,19 +12,18 @@ A Flutter mobile and web application designed to display a Student's Digital Ide
 | 1. Campus Dashboard | 2. Student ID Card |
 | :---: | :---: |
 | <img width="300" height="513" alt="Screenshot 2026-10-01 225443" src="https://github.com/user-attachments/assets/df05062c-c650-4d40-a317-50a8035f408f" />
- <br/> *Dashboard Overview with AppBar & ID Card* | <img width="415" height="574" alt="Screenshot 2026-10-01 220424" src="https://github.com/user-attachments/assets/b246afd7-445a-480c-b148-ec1ee483eef3" />
- <br/> *COMSATS Student ID Card & Active Dot* |
+ <br/>| <img width="415" height="574" alt="Screenshot 2026-10-01 220424" src="https://github.com/user-attachments/assets/b246afd7-445a-480c-b148-ec1ee483eef3" />
+ <br/>|
 
 | 3. Navigation Drawer | 4. Enrolled Courses Page |
 | :---: | :---: |
-| <img width="312" height="515" alt="Screenshot 2026-10-01 225518" src="https://github.com/user-attachments/assets/c50bfcd2-bc9e-4548-8f8f-27d514ded942" />
- *Drawer with Student Profile Links* |<img width="299" height="511" alt="Screenshot 2026-10-01 225533" src="https://github.com/user-attachments/assets/c6e57248-b3b2-45dd-8993-a3e3615171e8" />
-<br/> *Dynamic Enrolled Courses List* |
+| <img width="312" height="515" alt="Screenshot 2026-10-01 225518" src="https://github.com/user-attachments/assets/c50bfcd2-bc9e-4548-8f8f-27d514ded942" />|<img width="299" height="511" alt="Screenshot 2026-10-01 225533" src="https://github.com/user-attachments/assets/c6e57248-b3b2-45dd-8993-a3e3615171e8" />
+<br/> |
 
 | 5. Quick Notes Section |
 | :---: |
 | <img width="304" height="518" alt="Screenshot 2026-10-01 225507" src="https://github.com/user-attachments/assets/41d53da7-d130-4522-882b-1f3029847228" />
- <br/> *Interactive Notes Input & Saved Notes List* |
+ <br/> |
 
 ---
 
