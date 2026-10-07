@@ -25,17 +25,17 @@ A modern, production-grade personal healthcare organizer and medical history tra
 
 | 01. Splash & Onboarding | 02. Home Dashboard | 03. Doctors Directory |
 | :---: | :---: | :---: |
-| <img src="screenshots/01_splash_onboarding.png" width="260" alt="Splash & Onboarding" /> | <img src="screenshots/02_home_dashboard.png" width="260" alt="Home Dashboard" /> | <img src="screenshots/03_doctors_directory.png" width="260" alt="Doctors Directory" /> |
+| <img width="229" alt="LOGIN" src="https://github.com/user-attachments/assets/b296d6f2-2652-4630-872c-95fd2d1adb61" />| <img width="222" alt="home" src="https://github.com/user-attachments/assets/019b6696-ac0c-4118-bbce-b11d554df912" />| <img width="223" alt="doctor" src="https://github.com/user-attachments/assets/a87b2dbc-3954-4797-8ecf-f33da67e835b" />|
 | *Welcome screen, privacy reassurance & Google Sign-In* | *Quick stats, upcoming follow-ups & recent activity* | *Searchable directory with specialty filters* |
 
 | 04. Doctor Profile & Visits | 05. Medical History Timeline | 06. Add Medical Visit Flow |
 | :---: | :---: | :---: |
-| <img src="screenshots/04_doctor_profile.png" width="260" alt="Doctor Profile & Visits" /> | <img src="screenshots/05_history_timeline.png" width="260" alt="Medical History Timeline" /> | <img src="screenshots/06_add_visit_flow.png" width="260" alt="Add Medical Visit Flow" /> |
+| <img width="227" alt="PROFILE" src="https://github.com/user-attachments/assets/40a4dcb0-d895-4c34-96b1-86d41ae17473" />| <img width="229" alt="REPORT" src="https://github.com/user-attachments/assets/e6ab0cef-8288-4ffb-b367-395d98e79731" />| <img width="225" alt="report" src="https://github.com/user-attachments/assets/0d9a2314-bd5f-4bfe-8eb3-8226b2799721" />|
 | *Hospital map, contact info & chronological visit logs* | *Audit trail with diagnosis tags & quick export* | *Multi-step stepper (Doctor, Place, Vitals, Rx)* |
 
 | 07. Visit & Clinical Details | 08. Medical Reports Vault | 09. Settings & Cloud Sync |
 | :---: | :---: | :---: |
-| <img src="screenshots/07_visit_details.png" width="260" alt="Visit Details" /> | <img src="screenshots/08_medical_reports.png" width="260" alt="Medical Reports" /> | <img src="screenshots/09_settings_cloud_backup.png" width="260" alt="Settings & Cloud Backup" /> |
+| <img width="227" alt="PROFILE" src="https://github.com/user-attachments/assets/5e456d0e-843c-4880-b424-10351fc24caa" />| <img width="229" alt="REPORT" src="https://github.com/user-attachments/assets/8d095fa2-a4d5-47c0-9e34-f3a30119753c" />| <img width="231" alt="SETTING" src="https://github.com/user-attachments/assets/195c10eb-4534-4e74-a36d-358f1f5f6c34" />|
 | *Prescriptions, attachments, doctor notes & advice* | *Document organizer (X-Ray, Blood, MRI, Ultrasound)* | *Google Drive sync, biometrics & data export* |
 
 ---
