@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#c0c1ff", "secondary-fixed-dim": "#6bd8cb", "on-tertiary-fixed": "#07006c", "inverse-primary": "#93ccff", "on-surface": "#0b1c30", "inverse-on-surface": "#eaf1ff", "secondary": "#006a61", "outline": "#707881", "surface-container-lowest": "#ffffff", "tertiary": "#4648d4", "on-primary": "#ffffff", "surface-container-high": "#dce9ff", "primary-container": "#007bb9", "error-container": "#ffdad6", "outline-variant": "#bfc7d2", "primary": "#006194", "secondary-fixed": "#89f5e7", "on-secondary": "#ffffff", "on-secondary-fixed": "#00201d", "tertiary-fixed": "#e1e0ff", "on-secondary-fixed-variant": "#005049", "on-primary-fixed-variant": "#004b73", "inverse-surface": "#213145", "surface": "#f8f9ff", "surface-container-low": "#eff4ff", "surface-dim": "#cbdbf5", "on-primary-container": "#fdfcff", "surface-container": "#e5eeff", "background": "#f8f9ff", "surface-variant": "#d3e4fe", "on-background": "#0b1c30", "on-tertiary": "#ffffff", "tertiary-container": "#6063ee", "on-primary-fixed": "#001d31", "surface-container-highest": "#d3e4fe", "surface-bright": "#f8f9ff", "primary-fixed-dim": "#93ccff", "on-secondary-container": "#006f66", "on-tertiary-fixed-variant": "#2f2ebe", "secondary-container": "#86f2e4", "on-surface-variant": "#3f4850", "error": "#ba1a1a", "primary-fixed": "#cce5ff", "surface-tint": "#006398", "on-error-container": "#93000a", "on-tertiary-container": "#fffbff", "on-error": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.25rem", "gutter-sm": "0.75rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem", "gutter": "1rem", "margin-sm": "1rem", "space-xl": "2rem", "gutter-lg": "1.5rem", "space-lg": "1.5rem", "margin-lg": "2rem" }, "fontFamily": { "title-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-md": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="flex items-center justify-between px-margin-sm h-6 text-on-surface-variant font-label-sm text-label-sm select-none"><span class="font-label-sm text-label-sm">9:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[15px]">wifi</span><span class="material-symbols-outlined text-[15px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="My Medical History Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh_DhSSTIYKScm4SgRbW8TkzI8T1YZOGjZfX_kG-JfXdnlaFKTdzbNRD6YxhsiLJd9rVEAsVC2lGVi6GQWkp9j0VxJEaddtbvogUrUB0n7cb2OF-MOnsPDIZxr83VsT2nNoY7lkrqjP6_MSC8rQfgf0iRWtYjvG0eKl1DzJBsM5-5Hp2bc3oUO1Emdl8VzRUCcaoNwj0hjsedCg5vW5On4inDCeW3vKcwHvQ7JkPI"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight tracking-tight">Medical Reports</span><span class="font-label-sm text-label-sm text-on-surface-variant">My Medical History</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Search records" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/40 transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/40 relative transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMjFrx1LVXgjD04WioNgsRpWvcTUvgfTID-tbxiWsKAQx5iBFIMolJTSwkU6mGA-O-V_flPQu1oep-nAyQjfNTf-7lIUaHwiOl5ZXRmpPFjNDM6IqiG6yCxR9U-rNDfwsKSGKWN6e5U2s2o0zYSUJPWfmeJeqdr8shEn4dY_7mR8T4etWINlrTs4ONED08uAgI5wJbz_fXOex3Xrfq_n54lqEAJGXe7NapcleEZNA"/></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-12 select-none">
+<!-- Search & Quick Upload Header Row -->
+<div class="flex items-center gap-space-sm pt-space-md pb-space-sm">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-12 pl-11 pr-4 bg-surface-container-low text-on-surface font-body-md text-body-md rounded-full placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all" id="search-input" placeholder="Search reports, lab tests, scans..." type="text"/>
+</div>
+<button aria-label="Scan or upload documents" class="h-12 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center gap-space-xs shadow-md active:scale-95 transition-transform" id="quick-scan-trigger">
+<span class="material-symbols-outlined text-[20px]">document_scanner</span>
+<span class="hidden sm:inline">Upload</span>
+</button>
+</div>
+<!-- Drive Sync & Storage Banner -->
+<div class="mt-space-sm p-4 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">cloud_done</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Secure Cloud Vault</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">24.8 MB used of 15 GB free</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        Synced
+      </span>
+</div>
+<!-- Progress Indicator Bar -->
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 2.8%"></div>
+</div>
+</div>
+<!-- Category Filter Chips (Horizontal Scrollable) -->
+<div class="mt-space-md -mx-margin px-margin overflow-x-auto no-scrollbar flex items-center gap-2 py-1">
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all" data-category="all">
+      All (12)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="blood">
+      Blood Tests (4)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="xray">
+      X-Ray (3)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="mri">
+      MRI (2)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="ct">
+      CT Scan (1)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="us">
+      Ultrasound (1)
+    </button>
+<button class="filter-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-all" data-category="rx">
+      Prescriptions (1)
+    </button>
+</div>
+<!-- Section Title & Meta -->
+<div class="flex items-center justify-between mt-space-lg mb-space-sm">
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md text-on-surface">Recent Medical Records</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4 Shown</span>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-0.5">
+      Sort by Date
+      <span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</button>
+</div>
+<!-- Medical Document Cards Grid / List -->
+<div class="flex flex-col gap-space-md" id="reports-list">
+<!-- Card 1: CBC Blood Test -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-type="blood">
+<div class="flex items-start gap-3">
+<div class="relative w-16 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Close-up of a detailed medical laboratory blood test report printout on clean white paper showing hematology counts, normal ranges, and clinical stamps under neutral soft indoor clinic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDjBk-PeB37HSqmfAFNkoY9pOeENOWo792W2jIsxb-BgUA_6P0qvDN6nr-fIcO6ibEI4EEJ0rjRn_DHAPDUGBBKTLh28Pu3qOjcWE7xl-7__JFYw2irLoZTcR03Y3gN5gjE6756DgJHYe0e8Ke-LJmoA-1yWiJCPjIp1mvx_m5NpaZw9BF7CqyFw-pEAx1UjvlxI-3ZYt4NEPrvnA1UE6PEjO2xy6T5iRDqnI8Drc"/>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-on-surface/80 backdrop-blur-sm text-surface font-label-sm text-[10px] uppercase font-bold">PDF</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-[11px] truncate">
+              Normal Range
+            </span>
+<span class="font-body-sm text-body-sm text-outline flex-shrink-0">1.2 MB</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface truncate mt-1">Complete Blood Count (CBC)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">Dr. Ahmed Khan • City Medical Hospital</p>
+<div class="flex items-center gap-1.5 mt-1 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span>06 Oct 2026</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2 bg-surface-container-lowest">
+<button class="flex-1 h-9 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+          Preview
+        </button>
+<button class="h-9 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share
+        </button>
+<button aria-label="More actions" class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Chest X-Ray -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-type="xray">
+<div class="flex items-start gap-3">
+<div class="relative w-16 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-inverse-surface shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Digital radiographic scan visualization of an adult chest showing ribs, lungs, and spinal clarity rendered on a backlit diagnostic dark luminescent radiography monitor screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2JgbrNfXL_rUcJy9kKFgyk3mlUwcQ3ywUOQK0gPZs59WcnczNY8uZMVMa0ek4_fN6TihI6F25lmmrMR7LJ-sGUMMoblsidX2m_5RbXqn_yoLybtL9kIhFBxBURZpy7UdUcx_d4Hk0Xr5sK8pWZ27yQefB2rJJFN0vk4UTqWFV_pNaoHvxEjUymXA4cj9YbncGvf53iRLYvMzNV5ooJ-NoYiiP-dp2d4NCG-1Ahsc"/>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-primary/90 text-on-primary font-label-sm text-[10px] uppercase font-bold">IMG</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-[11px] truncate">
+              Radiology Clear
+            </span>
+<span class="font-body-sm text-body-sm text-outline flex-shrink-0">3.4 MB</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface truncate mt-1">Chest X-Ray Digital Scan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">Dr. Ahmed Khan • City Medical Hospital</p>
+<div class="flex items-center gap-1.5 mt-1 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span>06 Oct 2026</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2 bg-surface-container-lowest">
+<button class="flex-1 h-9 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+          Preview
+        </button>
+<button class="h-9 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share
+        </button>
+<button aria-label="More actions" class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+<!-- Card 3: Knee MRI Scan -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-type="mri">
+<div class="flex items-start gap-3">
+<div class="relative w-16 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Detailed diagnostic MRI scan cross-section of a human knee joint showcasing patella and cartilage structures with clinical blue tonal shading on pure medical background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgw7FY02UM8JdzdU2Za5zOrCQDBqnh2kUNLIUq7QsCgu31mJ6K2b8Bet_rOMQWSsVEaw372kWkHAOnwD8TAlVlgq2YDQrsLUH_RoP93ilhg0hU6SbHK1XMmlIvukotrPREYJ-tbM5OviGgGh31NwIMHcGjSovdVmdlbDzmRD0cX6YgRUqdzNP6proq8koP6YK4Sdq2mt7n1B8dUguUGJ_GojmzexSXZW6Pnejt7RQ"/>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-on-surface/80 backdrop-blur-sm text-surface font-label-sm text-[10px] uppercase font-bold">PDF</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-[11px] truncate">
+              Consultation Req.
+            </span>
+<span class="font-body-sm text-body-sm text-outline flex-shrink-0">4.8 MB</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface truncate mt-1">Knee MRI Scan Report</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">Dr. Marcus Vance • St. Jude Specialty</p>
+<div class="flex items-center gap-1.5 mt-1 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span>12 Jul 2026</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2 bg-surface-container-lowest">
+<button class="flex-1 h-9 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+          Preview
+        </button>
+<button class="h-9 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share
+        </button>
+<button aria-label="More actions" class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+<!-- Card 4: Lipid Profile & Glucose Panel -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 transition-transform active:scale-[0.99]" data-type="blood">
+<div class="flex items-start gap-3">
+<div class="relative w-16 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Physician chart with printed lipid biochemistry breakdown, laboratory reference tables, and physician signature seal on clean hospital report parchment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiYQ355bzMRBz8-oCAd3QSSHrtDCiGmlIAuIRsMuWEoLbdPTknxnwYC6JVwKWbDdwWqiAT4mNNscHe2eBtm6AVOmPD7PhAGAb3R6g3HxTxY8J8CXmQwukcUtzhuhclVRQu5XhrdWffgHgHrhQXbU5Nwq9TjXsmiY7K9u4RiDNr2bOq3iireqAQQmOaQx4ztUI0lt5CAp3m11gmre6RJ5uD4h08ox_jMbJy-M1ipzM"/>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-on-surface/80 backdrop-blur-sm text-surface font-label-sm text-[10px] uppercase font-bold">PDF</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-[11px] truncate">
+              Stable
+            </span>
+<span class="font-body-sm text-body-sm text-outline flex-shrink-0">890 KB</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface truncate mt-1">Lipid Profile & Glucose Panel</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">Dr. Elena Rostova • Community Care Clinic</p>
+<div class="flex items-center gap-1.5 mt-1 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span>02 May 2026</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2 bg-surface-container-lowest">
+<button class="flex-1 h-9 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+          Preview
+        </button>
+<button class="h-9 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share
+        </button>
+<button aria-label="More actions" class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Interactive Floating Speed Dial / Quick Upload Action Button -->
+<div class="fixed right-5 bottom-24 z-40 flex flex-col items-end gap-3">
+<!-- Pop-up Upload Menu Items -->
+<div class="hidden flex-col items-end gap-2.5 transition-all duration-200" id="upload-menu">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container-lowest shadow-lg text-on-surface font-label-md text-label-md hover:bg-surface-container active:scale-95 transition-all">
+<span>Scan via Camera</span>
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</div>
+</button>
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container-lowest shadow-lg text-on-surface font-label-md text-label-md hover:bg-surface-container active:scale-95 transition-all">
+<span>Photo Library</span>
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">image</span>
+</div>
+</button>
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container-lowest shadow-lg text-on-surface font-label-md text-label-md hover:bg-surface-container active:scale-95 transition-all">
+<span>Browse Files (PDF)</span>
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+</div>
+</button>
+</div>
+<!-- Main Floating Action Trigger Button -->
+<button aria-label="Upload Report Menu" class="h-14 px-5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-xl flex items-center gap-2 hover:bg-primary-container active:scale-95 transition-transform" id="fab-button">
+<span class="material-symbols-outlined text-[24px] transition-transform duration-300" id="fab-icon">add</span>
+<span>Upload Report</span>
+</button>
+</div>
+</div>
+<script>
+  // Filter chips click interactions
+  const filterChips = document.querySelectorAll('.filter-chip');
+  const cards = document.querySelectorAll('#reports-list article');
+
+  filterChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      // Toggle active chip style
+      filterChips.forEach(c => {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+      chip.classList.add('bg-primary', 'text-on-primary');
+      chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+
+      const selectedCategory = chip.getAttribute('data-category');
+      cards.forEach(card => {
+        const type = card.getAttribute('data-type');
+        if (selectedCategory === 'all' || type === selectedCategory) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Floating Upload Menu toggle
+  const fab = document.getElementById('fab-button');
+  const fabIcon = document.getElementById('fab-icon');
+  const uploadMenu = document.getElementById('upload-menu');
+  const scanTrigger = document.getElementById('quick-scan-trigger');
+
+  function toggleUploadMenu() {
+    const isHidden = uploadMenu.classList.contains('hidden');
+    if (isHidden) {
+      uploadMenu.classList.remove('hidden');
+      uploadMenu.classList.add('flex');
+      fabIcon.style.transform = 'rotate(45deg)';
+    } else {
+      uploadMenu.classList.add('hidden');
+      uploadMenu.classList.remove('flex');
+      fabIcon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  fab.addEventListener('click', toggleUploadMenu);
+  if (scanTrigger) {
+    scanTrigger.addEventListener('click', toggleUploadMenu);
+  }
+
+  // Quick Client-Side Filter Search
+  const searchInput = document.getElementById('search-input');
+  searchInput.addEventListener('input', (e) => {
+    const query = e.target.value.toLowerCase().trim();
+    cards.forEach(card => {
+      const text = card.innerText.toLowerCase();
+      if (text.includes(query)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_20px_-2px_rgba(15,23,42,0.06)]" data-active-classes="text-primary-container font-semibold bg-surface-container-low"><div class="flex items-center justify-around h-20 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-sm py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-sm py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="doctors" href="#"><span class="material-symbols-outlined text-[24px]">stethoscope</span><span class="font-label-sm text-label-sm mt-0.5">Doctors</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-sm py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="history-timeline" href="#"><span class="material-symbols-outlined text-[24px]">cloud_upload</span><span class="font-label-sm text-label-sm mt-0.5">History</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-sm py-space-xs rounded-full transition-all text-primary-container font-semibold bg-surface-container-low" data-path="medical-reports" href="#"><span class="material-symbols-outlined text-[24px]">description</span><span class="font-label-sm text-label-sm mt-0.5">Reports</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] px-space-sm py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[24px]">settings</span><span class="font-label-sm text-label-sm mt-0.5">Settings</span></a></div></nav></body></html>
