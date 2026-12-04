@@ -28,3 +28,8 @@ apps should request weather through a backend instead.
 
 The local API config is ignored by Git. If the key has been shared outside your
 trusted workspace, rotate it in OpenWeather before using the app.
+
+<img width="500" height="800" alt="4" src="https://github.com/user-attachments/assets/e5faadb3-b50c-4a42-b44b-26b16568cc0a" />
+<img width="500" height="800" alt="3" src="https://github.com/user-attachments/assets/8996d82b-5e99-47e5-a115-a49fed7576b3" />
+<img width="500" height="800" alt="2" src="https://github.com/user-attachments/assets/843812d2-2997-4df0-aab8-a722ec5637dc" />
+<img width="500" height="800" alt="1" src="https://github.com/user-attachments/assets/2b670160-9f50-4e3a-80aa-8dbe70de2971" />
