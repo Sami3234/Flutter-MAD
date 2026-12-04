@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SkyCast Weather (API)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/Weatherapp",
+      "program": "${workspaceFolder}/Weatherapp/lib/main.dart",
+      "toolArgs": [
+        "--dart-define-from-file=secrets/weather_api.json"
+      ]
+    }
+  ]
+}
